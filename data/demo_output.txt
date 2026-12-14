@@ -1,0 +1,18 @@
+Beta (cov/var) 1.127 -> unlevered cost of capital RU = 9.20%
+
+Cash flows: [-880000, -274942, 104999, 127130, 204018, 130990, 213289, 287844, 1001593]
+NPV @ RU 58,528 | IRR 10.14% | discounted payback 7.88 y | simple payback 7.09 y | PI 1.06
+
+All-in after-tax cost: offer A 2.77% (amortising), offer B 2.53% (30% year 4, 70% year 8)
+Levered beta 1.349 | cost of equity 10.42% | WACC 8.84%
+NPV @ WACC 81,628 | APV (NPV @ RU + PV tax shield) 86,830
+
+NPV @ WACC, price x unit cost (rows: price, columns: unit cost)
+    9.6     -347,115   -1,226,934   -2,106,752
+    9.9      307,166     -572,653   -1,452,471
+   10.2      961,447       81,628     -798,190
+   10.5    1,615,728      735,910     -143,909
+   10.8    2,270,009    1,390,191      510,372
+  base         rate 8.84%  NPV     81,628  IRR 10.14%
+  pessimistic  rate 9.84%  NPV -1,661,866  IRR -23.05%
+  optimistic   rate 7.84%  NPV  1,975,357  IRR 35.68%
