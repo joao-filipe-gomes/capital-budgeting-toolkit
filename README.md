@@ -2,6 +2,8 @@
 
 Appraisal of an investment project in Python: cash flows built from the income statement and working capital, NPV, IRR, payback and profitability index, beta from return series, the cost of a loan, WACC, APV, and sensitivity tables. It started as an Excel case for a corporate-finance course, where every step was a spreadsheet block; here each block is a small tested function.
 
+> **What this shows:** A complete project appraisal from the income statement to NPV, IRR, WACC and APV, plus sensitivity analysis. I found and documented two inconsistencies in my own spreadsheet while rebuilding it.
+
 The company and every number here are **fictional** (Harbor Beverages, a new bottling line).
 
 | NPV profile | What matters most |
