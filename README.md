@@ -1,4 +1,4 @@
-# Capital budgeting toolkit (Python)
+<img src="assets/banner.png" alt="Capital Budgeting Toolkit" width="100%">
 
 Appraisal of an investment project in Python: cash flows built from the income statement and working capital, NPV, IRR, payback and profitability index, beta from return series, the cost of a loan, WACC, APV, and sensitivity tables. It started as an Excel case for a corporate-finance course, where every step was a spreadsheet block; here each block is a small tested function.
 
